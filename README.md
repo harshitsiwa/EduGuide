@@ -106,3 +106,5 @@ Built as a personal learning and portfolio project to explore modern frontend we
 ## License
 
 This project is licensed under the MIT License.
+
+
